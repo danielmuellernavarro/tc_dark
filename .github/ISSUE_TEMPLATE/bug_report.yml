@@ -1,0 +1,36 @@
+name: Bug report
+description: Something does not work, or a window or editor is not dark.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Where it happens and how to get there. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    id: twincat-version
+    attributes:
+      label: TwinCAT version
+      placeholder: "e.g. 3.1.4026.14"
+    validations:
+      required: true
+  - type: dropdown
+    id: host
+    attributes:
+      label: Host
+      options:
+        - TwinCAT XAE Shell 64-bit
+        - TwinCAT XAE Shell 32-bit
+        - Visual Studio 2026
+        - Visual Studio 2022
+        - Visual Studio 2019
+        - Visual Studio 2017
+    validations:
+      required: true
+  - type: input
+    id: extension-version
+    attributes:
+      label: TwinCAT Dark Mode version
+      placeholder: "e.g. 1.0.0"
